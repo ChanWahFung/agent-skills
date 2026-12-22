@@ -1,4 +1,4 @@
 interface:
   display_name: "Review Proposal"
-  short_description: "通过多 Agent 审查方案完整性、必要复杂度与关键风险"
+  short_description: "按风险选择聚焦复核或多 Agent 审查，判断方案是否值得开发"
   default_prompt: "使用 $review-proposal 审查当前方案文档，给出放行判断、优先级建议和修复清单。"
