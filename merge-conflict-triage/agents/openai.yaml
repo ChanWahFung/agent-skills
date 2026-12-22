@@ -1,0 +1,4 @@
+interface:
+  display_name: "Merge Conflict Triage"
+  short_description: "在分支整合发生冲突时暂停现场、解释影响并给出解决建议"
+  default_prompt: "使用 $merge-conflict-triage 执行分支整合，遇到冲突先暂停并说明冲突点与建议。"

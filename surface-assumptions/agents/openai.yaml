@@ -1,0 +1,6 @@
+interface:
+  display_name: "Surface Assumptions"
+  short_description: "拆分事实、隐藏假设与推断，检查回答依赖的未确认前提"
+  default_prompt: "Use $surface-assumptions to analyze the facts, hidden assumptions, and inferences in the current discussion."
+policy:
+  allow_implicit_invocation: false
