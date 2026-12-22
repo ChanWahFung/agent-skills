@@ -4,7 +4,7 @@
 
 | 技能 | 适用场景 |
 | --- | --- |
-| [solution-design](solution-design/SKILL.md) | 从需求讨论整理出可评审的初步方案。 |
+| [solution-design](solution-design/SKILL.md) | 判断是否值得开发，整理推荐方案和验收方式。 |
 | [review-proposal](review-proposal/SKILL.md) | 对已有方案进行多视角独立审查，给出放行判断和修正建议。 |
 | [surface-assumptions](surface-assumptions/SKILL.md) | 显式调用 `$surface-assumptions`，检查结论依赖的事实和隐藏假设。 |
 | [merge-conflict-triage](merge-conflict-triage/SKILL.md) | 分支整合遇到冲突时保留现场，说明影响，等待确认。 |
