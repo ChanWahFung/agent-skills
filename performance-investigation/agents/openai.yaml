@@ -1,0 +1,7 @@
+interface:
+  display_name: "Performance Investigation"
+  short_description: "定位性能瓶颈，用可证伪的原型和量化证据筛选优化方案"
+  default_prompt: "使用 $performance-investigation，先核实我真正想改善的用户体验，质疑当前原因假设，复用已有实测证据，给出最值得验证的方向、收益预期和止损条件。"
+
+policy:
+  allow_implicit_invocation: true

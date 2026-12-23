@@ -7,6 +7,7 @@
 | 你遇到的问题 | 选用技能 | 你会得到 |
 | --- | --- | --- |
 | 有了需求，具体要实现什么？ | [`solution-design`](solution-design/SKILL.md) | 供讨论的初步方案，包含建议方向、行为变化和待定事项 |
+| 系统慢在哪里，哪个优化方向值得投入？ | [`performance-investigation`](performance-investigation/SKILL.md) | 性能瓶颈的证据、可验证的优化方案和实际能力边界 |
 | 照着文档开发，哪里可能做错或无法验收？ | [`review-proposal`](review-proposal/SKILL.md) | 文档中的遗漏和矛盾、影响范围及修正建议 |
 | AI 把哪些未经我确认的细节当成了定论？ | [`surface-assumptions`](surface-assumptions/SKILL.md) | 隐含的假设、判断错误的后果及核实方法 |
 | 解决 Git 冲突时，怎样避免破坏已有功能？ | [`merge-conflict-triage`](merge-conflict-triage/SKILL.md) | 双方意图、不同取舍的风险和处理建议，供你决策 |
@@ -42,6 +43,19 @@ pnpm dlx skills add ChanWahFung/agent-skills --skill solution-design
 ```
 
 技能只做调研和设计，交付草案后不会自动进入开发。
+
+### 诊断性能并验证方案 · `performance-investigation`
+
+适合性能目标明确、原因不明，或多轮优化仍未达标的场景。已有压测记录可以直接接着用。
+
+```text
+用户反馈高峰期翻页很慢，我怀疑要加缓存。先检查我的判断是否成立。
+复用已有压测记录，指出最值得验证的假设和能推翻它的反例。
+可以在本机隔离环境中验证原型。每轮先说明预期收益、对照方法和停止条件。
+最后给出实际改善、未达目标和建议，不进入正式开发。
+```
+
+只想讨论时，可以明确要求「仅分析已有证据，不运行原型」。参见[翻页案例](performance-investigation/examples/formal-answer-concurrency.md)。
 
 ### 评审开发文档 · `review-proposal`
 
